@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TareasWinFormsDesigner", "TareasWinFormsDesigner.csproj", "{8B34A03E-5D14-B27E-03F1-7B62A51BB463}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B34A03E-5D14-B27E-03F1-7B62A51BB463}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B34A03E-5D14-B27E-03F1-7B62A51BB463}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B34A03E-5D14-B27E-03F1-7B62A51BB463}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B34A03E-5D14-B27E-03F1-7B62A51BB463}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81FB3B21-F5DB-49BE-9702-8FD1B9C7EB25}
+	EndGlobalSection
+EndGlobal
